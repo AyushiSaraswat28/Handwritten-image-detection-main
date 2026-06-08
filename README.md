@@ -1,1 +1,1 @@
-# Handwritten-image-detection-main
+# Handwritten-image-detection
